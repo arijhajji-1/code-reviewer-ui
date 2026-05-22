@@ -1,16 +1,65 @@
-# React + Vite
+# 🖥️ Code Reviewer UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React frontend for the [Smart Code Review](https://github.com/arijhajji-1/smart-code-review) agentic AI pipeline. Upload any code file and watch the AI review stream in real time.
 
-Currently, two official plugins are available:
+🔧 **Backend repo:** [github.com/arijhajji-1/smart-code-review](https://github.com/arijhajji-1/smart-code-review)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📂 **File upload** — drag and drop any `.py`, `.js`, `.ts`, `.java`, `.php`, `.cs` file
+- ⚡ **Streaming** — AI review appears word by word in real time
+- 🔍 **Smart search** — ask natural language questions about past reviews
+- 🌑 **Dark UI** — GitHub-style dark theme built with Tailwind CSS
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting started
+
+### 1. Clone the repo
+
+```bash
+git clone https://github.com/arijhajji-1/code-reviewer-ui.git
+cd code-reviewer-ui
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Create `.env.local`
+
+```
+VITE_API_URL=http://localhost:8000
+```
+
+### 4. Start the backend first
+
+Make sure the [backend](https://github.com/arijhajji-1/smart-code-review) is running at `http://localhost:8000`
+
+### 5. Run the frontend
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173)
+
+---
+
+## 🛠️ Tech stack
+
+| Tool | Role |
+|---|---|
+| React + Vite | Frontend framework |
+| Tailwind CSS v4 | Styling |
+| Fetch API | Streaming HTTP requests |
+
+---
+
+## 📄 License
+
+MIT
