@@ -1,5 +1,7 @@
 import { useState, useRef } from "react";
 
+const API_URL = import.meta.env.VITE_API_URL;
+
 export default function App() {
   const [file, setFile] = useState(null);
   const [review, setReview] = useState("");
@@ -16,7 +18,7 @@ export default function App() {
     const formData = new FormData();
     formData.append("file", file);
 
-    const response = await fetch("http://localhost:8000/review", {
+    const response = await fetch(`${API_URL}/review`, {
       method: "POST",
       body: formData,
     });
@@ -40,7 +42,7 @@ export default function App() {
   const handleSearch = async () => {
     if (!query) return;
     const response = await fetch(
-      `http://localhost:8000/search?q=${encodeURIComponent(query)}`
+      `${API_URL}/search?q=${encodeURIComponent(query)}`
     );
     const data = await response.json();
     setSearchResult(data.results);
